@@ -12,7 +12,6 @@ This software was written/adapted and produced by Lynn B. Wilson III with help f
 ### Curriculum Vitae and List of Publications for Lynn B. Wilson III
 * [List of Publications](http://ham.space.umn.edu/~lbwilson/www/list_of_publications_cv.pdf)
 * [Curriculum Vitae](http://ham.space.umn.edu/~lbwilson/www/CV.pdf)
-
 * [SAO/NASA ADS Publication List](http://adsabs.harvard.edu/cgi-bin/nph-abs_connect?library&libname=My+Papers&libid=4c920ddb00)
 * [Google Scholar Publication List](http://scholar.google.com/citations?user=trL1hO8AAAAJ)
 
@@ -160,9 +159,9 @@ IDL would have to create a dummy copy of _cc_ before performing the operation, w
 If you find any bugs, I would greatly appreciate it if you would e-mail me at one of the two following addresses with notes listing the error messages and which program/file contained the error:
 
 *  ***lynn [dot] b [dot] wilsoniii [at] gmail [dot] com***
-- Download the software, example files, and presentations at [UMN Wind 3DP Software](https://github.com/lynnbwilsoniii/wind_3dp_pros.git)
+- Download the software, example files, and presentations at [UMN _Wind_ 3DP Software](https://github.com/lynnbwilsoniii/wind_3dp_pros.git)
 - Uncompress the zipped tar ball (wind_3dp_pros tar ball) and put the folder in the directory that you move to when working in IDL.
-- Add appropriate data files to the _~/wind_3dp_pros/wind_data_dir_ subdirectories (see documentation/explanation in PDF files provided at [UMN Wind 3DP Software](https://github.com/lynnbwilsoniii/wind_3dp_pros.git))
+- Add appropriate data files to the _~/wind_3dp_pros/wind_data_dir_ subdirectories (see documentation/explanation in PDF files provided at [UMN _Wind_ 3DP Software](https://github.com/lynnbwilsoniii/wind_3dp_pros.git))
 - **IDL Path Specifications**
   - If you work with a Unix or Linux based platform, it is useful to use a _.bash_profile_ or _.bashrc_.
 
@@ -226,7 +225,7 @@ If, instead, you have a _.cshrc_ file, then you can add the following accordingl
 ## Useful Tutorials and/or Examples
 One should note that the PDF tutorial is older than the text file tutorial.  The PDF file is also more specific to a Sun Machine based approach as opposed to a generalized operating system approach.  The PDF file also assumes you use an older version of the 3DP software which still calls **load_wi_h0_mfi.pro**.  Regardless, both tutorials attempt to show examples of how one might run any given program in the UMN 3DP software.  One should also note that plot examples in the PDF file may have spurious data points.  For instance, Figure 1 in the PDF file has about 4 data points which seem out of place at low energy.  This was due to a typo in an older version of **convert_vframe.pro** and those points should be ignored.  They also produced the anomalous beam-like feature in the parallel cut (red line) of the distribution function (which should also be ignored since it is not there when the typo is corrected).  
 
-* Tutorials and other documents can be found at [UMN Wind 3DP Software](https://github.com/lynnbwilsoniii/wind_3dp_pros.git)
+* Tutorials and other documents can be found at [UMN _Wind_ 3DP Software](https://github.com/lynnbwilsoniii/wind_3dp_pros.git)
 
 ### Changes/Differences with Berkeley SSL Software
 An up to date list of the changed and added software can be found in the _~/wind_3dp_pros/LYNN_PRO/_ directory under the file name **list_of_3DP-TPLOT_pros-changed.txt**.  This file is more likely up-to-date than the list given below, but both should be similar.  The list of updated routines can be found at:
@@ -234,7 +233,7 @@ An up to date list of the changed and added software can be found in the _~/wind
 
 ## Numerical Shock Analysis Software
 Software for numerically solving the Rankine-Hugoniot conservation relations and numerically estimating the critical Mach number can be found at:
-*  [UMN Wind 3DP Software](https://github.com/lynnbwilsoniii/wind_3dp_pros.git)
+*  [UMN _Wind_ 3DP Software](https://github.com/lynnbwilsoniii/wind_3dp_pros.git)
 
 ## Wavelet Transforms
 Wavelet transform discussions have moved here:
@@ -252,5 +251,3 @@ Wavelet transform discussions have moved here:
 * Angelopoulos, V. (2008), The THEMIS Mission, _Space Sci. Rev._, **141**, 5-34, doi:10.1007/s11214-008-9336-1.  [Angelopoulos, (2008)](http://adsabs.harvard.edu/abs/2008SSRv..141....5A)
 * Auster, H.U. _et al._, (2008), The THEMIS Fluxgate Magnetometer, _Space Sci. Rev._, **141**, 235-264, doi:10.1007/s11214-008-9365-9.  [Auster et al., (2008)](http://adsabs.harvard.edu/abs/2008SSRv..141..235A)
 * McFadden, J.P. _et al._, (2008), The THEMIS ESA Plasma Instrument and In-flight Calibration, _Space Sci. Rev._, **141**, 277-302, doi:10.1007/s11214-008-9440-2.  [McFadden et al., (2008)](http://adsabs.harvard.edu/abs/2008SSRv..141..277M)
-
-
