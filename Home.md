@@ -20,5 +20,5 @@ This software was written/adapted and produced by Lynn B. Wilson III with help f
 * [Wind Wikipedia Webpage](http://en.wikipedia.org/wiki/WIND_(spacecraft))
 
 ### The Software and Documentation
-* The software can be found at:  [UMN Wind 3DP Software](https://github.com/lynnbwilsoniii/wind_3dp_pros.git)
-* The documentation can be found at:  [UMN 3DP Documentation](https://github.com/lynnbwilsoniii/wind_3dp_pros/wiki/Software-Documentation)
+* The software can be found at:  [UMN _Wind_ 3DP Software](https://github.com/lynnbwilsoniii/wind_3dp_pros.git)
+* The documentation can be found at:  [UMN _Wind_ 3DP Documentation](https://github.com/lynnbwilsoniii/wind_3dp_pros/wiki/Software-Documentation)
