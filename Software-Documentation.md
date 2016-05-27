@@ -10,8 +10,8 @@ This software was written/adapted and produced by Lynn B. Wilson III with help f
   * 301-286-6487
 
 ### Curriculum Vitae and List of Publications for Lynn B. Wilson III
-* [List of Publications](http://ham.space.umn.edu/~lbwilson/www/list_of_publications_cv.pdf)
-* [Curriculum Vitae](http://ham.space.umn.edu/~lbwilson/www/CV.pdf)
+* [List of Publications](https://github.com/lynnbwilsoniii/wiki_files_movies/blob/b705a95e4d64fe55c4aa903c912f10e3d030ad63/list_of_publications_cv.pdf)
+* [Curriculum Vitae](https://github.com/lynnbwilsoniii/wiki_files_movies/blob/b705a95e4d64fe55c4aa903c912f10e3d030ad63/CV.pdf)
 * [SAO/NASA ADS Publication List](http://adsabs.harvard.edu/cgi-bin/nph-abs_connect?library&libname=My+Papers&libid=4c920ddb00)
 * [Google Scholar Publication List](http://scholar.google.com/citations?user=trL1hO8AAAAJ)
 
@@ -243,11 +243,11 @@ Wavelet transform discussions have moved here:
 * Bell, T.F. and H.D. Ngo (1990), Electrostatic lower hybrid waves excited by electromagnetic whistler mode waves scattering from planar magnetic-field-aligned plasma density irregularities, _J. Geophys. Res._ **95**, 149-172, doi:10.1029/JA095iA01p00149.  [Bell&Ngo, (1990)](http://adsabs.harvard.edu/abs/1990JGR....95..149B)
 * Stix, T.H. (1962), The Theory of Plasma Waves, New York: McGraw-Hill.  [Stix, (1962)](http://adsabs.harvard.edu/abs/1962tpw..book.....S)
 * Stix, T.H. (1992), Waves in plasmas, New York: Springer.  [Stix, (1992)](http://adsabs.harvard.edu/abs/1992wapl.book.....S)
-* Torrence, C. and G.P. Compo (1998), A Practical Guide to Wavelet Analysis, _Bull. Amer. Meteor. Soc._, **79**, 61-78, doi:10.1175/15200477(1998)079.  [Torrence&Compo, (1998)](http://ham.space.umn.edu/~lbwilson/www/Torrence_and_Compo_1998.pdf)
-* Lau, K.-M. and Weng, H. (1995), Climate Signal Detection Using Wavelet Transform:  How to Make a Time Series Sing, _Bull. Amer. Meteor. Soc._, **76**, 2391-2402.  [Lau&Weng, (1995)](http://ham.space.umn.edu/~lbwilson/www/Lau_and_Weng_1995.pdf)
-* Hudgins, L., C.A. Friehe, and M.E. Mayer (1993), Wavelet Transforms and Atmospheric Turbulence, _Phys. Rev. Lett._, **71**, 3279-3282.  [Hudgins et al., (1993)](http://ham.space.umn.edu/~lbwilson/www/Hudgins_etal_1993.pdf)
-* Morlet, J., G. Arens, E. Fourgeau, and D. Giard (1982a), Wave propagation and sampling theory-Part I:  Complex signal and scattering in multilayered media, _Geophys._, **47**, 203-221.  [Morlet et al., (1982a)](http://ham.space.umn.edu/~lbwilson/www/Morlet_etal_1982_Part1.pdf)
-* Morlet, J., G. Arens, E. Fourgeau, and D. Giard (1982b), Wave propagation and sampling theory-Part II:  Sampling theory and complex waves, _Geophys._, **47**, 222-236.  [Morlet et al., (1982b)](http://ham.space.umn.edu/~lbwilson/www/Morlet_etal_1982_Part2.pdf)
+* Torrence, C. and G.P. Compo (1998), A Practical Guide to Wavelet Analysis, _Bull. Amer. Meteor. Soc._, **79**, 61-78, doi:10.1175/15200477(1998)079.  [Torrence&Compo, (1998)](http://adsabs.harvard.edu/abs/1998BAMS...79...61T)
+* Lau, K.-M. and Weng, H. (1995), Climate Signal Detection Using Wavelet Transform:  How to Make a Time Series Sing, _Bull. Amer. Meteor. Soc._, **76**, 2391-2402.  [Lau&Weng, (1995)](http://adsabs.harvard.edu/abs/1995BAMS...76.2391L)
+* Hudgins, L., C.A. Friehe, and M.E. Mayer (1993), Wavelet Transforms and Atmospheric Turbulence, _Phys. Rev. Lett._, **71**, 3279-3282.  [Hudgins et al., (1993)](http://adsabs.harvard.edu/abs/1993PhRvL..71.3279H)
+* Morlet, J., G. Arens, E. Fourgeau, and D. Giard (1982a), Wave propagation and sampling theory-Part I:  Complex signal and scattering in multilayered media, _Geophys._, **47**, 203-221.  [Morlet et al., (1982a)](http://library.seg.org/doi/abs/10.1190/1.1441328)
+* Morlet, J., G. Arens, E. Fourgeau, and D. Giard (1982b), Wave propagation and sampling theory-Part II:  Sampling theory and complex waves, _Geophys._, **47**, 222-236.  [Morlet et al., (1982b)](http://library.seg.org/doi/abs/10.1190/1.1441329)
 * Angelopoulos, V. (2008), The THEMIS Mission, _Space Sci. Rev._, **141**, 5-34, doi:10.1007/s11214-008-9336-1.  [Angelopoulos, (2008)](http://adsabs.harvard.edu/abs/2008SSRv..141....5A)
 * Auster, H.U. _et al._, (2008), The THEMIS Fluxgate Magnetometer, _Space Sci. Rev._, **141**, 235-264, doi:10.1007/s11214-008-9365-9.  [Auster et al., (2008)](http://adsabs.harvard.edu/abs/2008SSRv..141..235A)
 * McFadden, J.P. _et al._, (2008), The THEMIS ESA Plasma Instrument and In-flight Calibration, _Space Sci. Rev._, **141**, 277-302, doi:10.1007/s11214-008-9440-2.  [McFadden et al., (2008)](http://adsabs.harvard.edu/abs/2008SSRv..141..277M)
