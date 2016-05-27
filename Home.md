@@ -2,7 +2,7 @@
 This software was written/adapted and produced by Lynn B. Wilson III with help from M. Pulupa, S.D. Bale, P. Schroeder, M. Wilber, D. Larson, J. McFadden, K. Meziane, K. Kersten, A. Breneman, P. Cruce, A. Koval, and A. Vinas.
 
 ### Contact Information for Lynn B. Wilson III
-  * Current E-Mail Addresses:((printed quasi-phonetically to avoid spam))
+  * Current E-Mail Addresses (printed quasi-phonetically to avoid spam):
     * _lynn [dot] b [dot] wilsoniii [at] gmail [dot] com_
   * Current Mailing Address:
     * NASA, Goddard Space Flight Center (GSFC), Code 672, Bldg. 21, Room 143A, Greenbelt, MD 20771
