@@ -9,12 +9,6 @@ This software was written/adapted and produced by Lynn B. Wilson III with help f
 * Current Work Phone Number:
   * 301-286-6487
 
-### Curriculum Vitae and List of Publications for Lynn B. Wilson III
-* [List of Publications](https://github.com/lynnbwilsoniii/wiki_files_movies/blob/75600f6b4ee5dc7ff4bf35131715c106cb76b871/list_of_publications_cv.pdf)
-* [Curriculum Vitae](https://github.com/lynnbwilsoniii/wiki_files_movies/blob/beba2a804d256a6adbe1cf1b46e4451b9fd9805b/CV.pdf)
-* [SAO/NASA ADS Publication List](http://adsabs.harvard.edu/cgi-bin/nph-abs_connect?library&libname=My+Papers&libid=4c920ddb00)
-* [Google Scholar Publication List](http://scholar.google.com/citations?user=trL1hO8AAAAJ)
-
 ### Links for the Wind Spacecraft
 * [List of Publications by Year](http://wind.nasa.gov/bibliographies.php)
 * [Wind Wikipedia Webpage](http://en.wikipedia.org/wiki/WIND_(spacecraft))
