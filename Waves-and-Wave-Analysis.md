@@ -169,7 +169,7 @@ Using this combined with the initial condition given by:
 
 we can numerically analyze the two original PDEs to arrive at the animated result shown below.
 
-![example magnetic soliton nonlinearly steepening](https://github.com/lynnbwilsoniii/wiki_files_movies/blob/c0aae11e2875f81082cf923c986cb2cb65cd0ad0/Nonlinear_Wave_Steepening_beta-2.0_Xfac-20.0_dt-0.1500_FrameRate-50.0.gif)
+![example magnetic soliton nonlinearly steepening](https://github.com/lynnbwilsoniii/wiki_files_movies/blob/575c6b2ca1577929353676b46f01a539f57e1d7d/Nonlinear_Wave_Steepening_beta-2.0_Xfac-20.0_dt-0.1500_FrameRate-60.0.gif)
 
 ## Wavelet Transforms
 
