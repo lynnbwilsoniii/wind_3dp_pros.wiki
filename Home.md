@@ -10,7 +10,7 @@ This software was written/adapted and produced by Lynn B. Wilson III with help f
   * 301-286-6487
 
 ### Curriculum Vitae and List of Publications for Lynn B. Wilson III
-* [List of Publications](https://github.com/lynnbwilsoniii/wiki_files_movies/blob/575c6b2ca1577929353676b46f01a539f57e1d7d/list_of_publications_cv.pdf)
+* [List of Publications](https://github.com/lynnbwilsoniii/wiki_files_movies/blob/fbafa67d90049e6ffbf1fb23ad621a2c747cbfd9/list_of_publications_cv.pdf)
 * [Curriculum Vitae](https://github.com/lynnbwilsoniii/wiki_files_movies/blob/b5c14e7b3df8fa7190b72575a3a2b8ec16b652e0/CV.pdf)
 * [SAO/NASA ADS Publication List](http://adsabs.harvard.edu/cgi-bin/nph-abs_connect?library&libname=My+Papers&libid=4c920ddb00)
 * [Google Scholar Publication List](http://scholar.google.com/citations?user=trL1hO8AAAAJ)
