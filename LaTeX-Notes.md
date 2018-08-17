@@ -72,7 +72,7 @@ The structure of any _LaTeX_ document must begin and end with the following comm
 
 The ** \documentclass ** command in _LaTeX_ is specified with a set of _options_ and a defined _class_ in the following manner:  
 
-    \documentclass[options]{class
+    \documentclass[options]{class}
 
 and this type of format is semi-universal in any built-in _LaTeX_ command.  The square brackets enclose a list of options, separated by commas while the curly braces enclose the document class.  The same can be done with the ** \usepackage ** command in the following manner:
 
@@ -264,7 +264,7 @@ Each of these files contains detailed explanations and examples of how to set up
 
 An example _.bib_ file can be found at:  
 
-* [my_bib_maker.bib](https://github.com/lynnbwilsoniii/wiki_files_movies/blob/16154919902de71c3ca63414037f24dade99fe3c/my_bib_maker.bib)
+* [my_bib_maker.bib](https://github.com/lynnbwilsoniii/wiki_files_movies/blob/4d278335ce6887e2d446a7c52989a05be740d5f7/my_bib_maker.bib)
 
 and examples of how to use and/or make them can be found at:
 
@@ -359,8 +359,8 @@ A general set of mathematical formulae and typesetting tricks/tips can be found 
 
 and their practical use is shown in the following two files:
 
-* [My Math Tricks TeX File](https://github.com/lynnbwilsoniii/wiki_files_movies/blob/61d118342e7d180906f2d64d0dcd7bd455a3e9dc/general_math_tricks.tex)
-* [My Math Tricks PDF File](https://github.com/lynnbwilsoniii/wiki_files_movies/blob/61d118342e7d180906f2d64d0dcd7bd455a3e9dc/general_math_tricks.pdf)
+* [My Math Tricks TeX File](https://github.com/lynnbwilsoniii/wiki_files_movies/blob/4d278335ce6887e2d446a7c52989a05be740d5f7/general_math_tricks.tex)
+* [My Math Tricks PDF File](https://github.com/lynnbwilsoniii/wiki_files_movies/blob/4d278335ce6887e2d446a7c52989a05be740d5f7/general_math_tricks.pdf)
 
 ## Referencing Footnote Tricks/Tips
 
