@@ -264,7 +264,7 @@ Each of these files contains detailed explanations and examples of how to set up
 
 An example _.bib_ file can be found at:  
 
-* [my_bib_maker.bib](https://github.com/lynnbwilsoniii/wiki_files_movies/blob/4d278335ce6887e2d446a7c52989a05be740d5f7/my_bib_maker.bib)
+* [my_bib_maker.bib](https://github.com/lynnbwilsoniii/wiki_files_movies/blob/58cc883c4f7020a914eb676b4ea0cc38065d846f/my_bib_maker.bib)
 
 and examples of how to use and/or make them can be found at:
 
