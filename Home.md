@@ -12,7 +12,7 @@ This software was written/adapted and produced by Lynn B. Wilson III with help f
 ### Curriculum Vitae and List of Publications for Lynn B. Wilson III
 * [List of Publications](https://github.com/lynnbwilsoniii/wiki_files_movies/blob/9cfd87507a4f5c8f6ed26719124f887d9fc6649c/list_of_publications_cv.pdf)
 * [Curriculum Vitae](https://github.com/lynnbwilsoniii/wiki_files_movies/blob/58cc883c4f7020a914eb676b4ea0cc38065d846f/CV.pdf)
-* [SAO/NASA ADS Publication List](http://adsabs.harvard.edu/cgi-bin/nph-abs_connect?library&libname=My+Papers&libid=4c920ddb00)
+* [SAO/NASA ADS Publication List](ui.adsabs.harvard.edu/public-libraries/9_KoTQ5pSgyeo8DDJhVUnA)
 * [Google Scholar Publication List](http://scholar.google.com/citations?user=trL1hO8AAAAJ)
 
 ### Links for the Wind Spacecraft
