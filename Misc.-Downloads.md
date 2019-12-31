@@ -34,7 +34,7 @@ Example bash profile can be found at:
 One should note that the PDF tutorial is older than the text file tutorial.  The PDF file is also more specific to a Sun Machine based approach as opposed to a generalized operating system approach.  The PDF file also assumes you use an older version of the 3DP software which still calls **load_wi_h0_mfi.pro**.  Regardless, both tutorials attempt to show examples of how one might run any given program in the UMN 3DP software.  One should also note that plot examples in the PDF file may have spurious data points.  For instance, Figure 1 in the PDF file has about 4 data points which seem out of place at low energy.  This was due to a typo in an older version of **convert_vframe.pro** and those points should be ignored.  They also produced the anomalous beam-like feature in the parallel cut (red line) of the distribution function (which should also be ignored since it is not there when the typo is corrected).  \\
 
 * Extended overview of altered TPLOT routines (background on instrument etc., PDF file):
-  * [Wind/3DP TPLOT Tutorial/Setup](https://github.com/lynnbwilsoniii/wiki_files_movies/blob/b705a95e4d64fe55c4aa903c912f10e3d030ad63/wind3dp_tplot_tutorial_post_v221.pdf)
+  * [Wind/3DP TPLOT Tutorial/Setup](https://github.com/lynnbwilsoniii/wiki_files_movies/blob/4be5e81458efe3d7c8b8643df6efcce20eb5552c/wind3dp_tplot_tutorial_post_v221.pdf)
 * Extended overview of altered TPLOT routines (crib sheet):
   * **tplot_crib_tutorial.txt**  (found in ~/wind_3dp_pros/wind_3dp_cribs/ directory)
 * Wind 3DP Instrument Documentation:
