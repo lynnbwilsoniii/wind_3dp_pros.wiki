@@ -223,7 +223,7 @@ One should note that the PDF tutorial is older than the text file tutorial.  The
 
 ### Changes/Differences with Berkeley SSL Software
 An up to date list of the changed and added software can be found in the _~/wind_3dp_pros/LYNN_PRO/_ directory under the file name **list_of_3DP-TPLOT_pros-changed.txt**.  This file is more likely up-to-date than the list given below, but both should be similar.  The list of updated routines can be found at:
-*  [[umn_updated_3dp_routines|Updated/Changed TPLOT Routine List]]
+*  [Updated/Changed TPLOT Routine List](https://github.com/lynnbwilsoniii/wind_3dp_pros/tree/master/LYNN_PRO)
 
 ## Numerical Shock Analysis Software
 Software for numerically solving the Rankine-Hugoniot conservation relations and numerically estimating the critical Mach number can be found at:
