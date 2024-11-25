@@ -264,7 +264,7 @@ Each of these files contains detailed explanations and examples of how to set up
 
 An example _.bib_ file can be found at:  
 
-* [my_bib_maker.bib](https://github.com/lynnbwilsoniii/wiki_files_movies/blob/05eb2e21a948b2b341077cc6889ad17fb49afce9/my_bib_maker.bib)
+* [my_bib_maker.bib](https://github.com/lynnbwilsoniii/wiki_files_movies/blob/00991f9a6d98fa23695617a91964e9ac01ff433f/my_bib_maker.bib)
 
 and examples of how to use and/or make them can be found at:
 
@@ -359,8 +359,8 @@ A general set of mathematical formulae and typesetting tricks/tips can be found 
 
 and their practical use is shown in the following two files:
 
-* [My Math Tricks TeX File](https://github.com/lynnbwilsoniii/wiki_files_movies/blob/6b04aefbcec0d00ddea7b153c71fbb395ba4bf01/general_math_tricks.tex)
-* [My Math Tricks PDF File](https://github.com/lynnbwilsoniii/wiki_files_movies/blob/6b04aefbcec0d00ddea7b153c71fbb395ba4bf01/general_math_tricks.pdf)
+* [My Math Tricks TeX File](https://github.com/lynnbwilsoniii/wiki_files_movies/blob/00991f9a6d98fa23695617a91964e9ac01ff433f/general_math_tricks.tex)
+* [My Math Tricks PDF File](https://github.com/lynnbwilsoniii/wiki_files_movies/blob/00991f9a6d98fa23695617a91964e9ac01ff433f/general_math_tricks.pdf)
 
 ## Referencing Footnote Tricks/Tips
 
